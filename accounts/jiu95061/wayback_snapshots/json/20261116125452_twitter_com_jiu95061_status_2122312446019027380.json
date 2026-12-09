@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1749512000340942848",
+    "conversation_id": "2122048916849844471",
+    "created_at": "2026-11-16T12:54:52.000Z",
+    "display_text_range": [
+      17,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T13:54:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122312446019027380"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1856717829363613696",
+          "start": 0,
+          "username": "JOjEQfAzEc15589"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122312446019027380",
+    "in_reply_to_user_id": "1856717829363613696",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122048916849844471",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@JOjEQfAzEc15589 真的好尬"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1749512000340942848",
+        "conversation_id": "2122048916849844471",
+        "created_at": "2026-11-16T12:54:52.000Z",
+        "display_text_range": [
+          17,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T13:54:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122312446019027380"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1856717829363613696",
+              "start": 0,
+              "username": "JOjEQfAzEc15589"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122312446019027380",
+        "in_reply_to_user_id": "1856717829363613696",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122048916849844471",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JOjEQfAzEc15589 真的好尬"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1856717829363613696",
+        "conversation_id": "2122048916849844471",
+        "created_at": "2026-11-15T19:27:42.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T20:27:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122048916849844471"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122048916849844471",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 28788,
+          "like_count": 228,
+          "quote_count": 1,
+          "reply_count": 72,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "ai片的受众群体到底是谁"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-22T19:19:11.000Z",
+        "description": "🐰千花瞳👁️/intp/双相ii型/退学女高/自伤/od/m/顺女友跨/账号会发裸照 血图⚠️//家里不给生活费我没饭吃\n🚪：52/66/88/188/520/1314 66以上开朋友圈。\n略懂药理\n💕想入的可以私我要赞赏码/支付宝口令也支持 谢谢爸爸\n谢谢关注喵\n门槛or普通转账都是不退的！",
+        "id": "1749512000340942848",
+        "is_identity_verified": false,
+        "location": "在你身边",
+        "most_recent_tweet_id": "2122312446019027380",
+        "name": "千花瞳🐹",
+        "pinned_tweet_id": "2116891194303414681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1749512000340942848/1776887226",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116565075524001792/K76rYUq2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1423,
+          "following_count": 232,
+          "like_count": 1279,
+          "listed_count": 1,
+          "media_count": 329,
+          "tweet_count": 2068
+        },
+        "url": "",
+        "username": "jiu95061",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-13T15:17:03.000Z",
+        "description": "我想发什么就发什么\n不接推广 接受口令红包打赏",
+        "id": "1856717829363613696",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122297160993792447",
+        "name": "我一个人带孩子一点也不累",
+        "pinned_tweet_id": "2115557378443907323",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1856717829363613696/1788299591",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094906392490717184/D8HB5hq5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2049,
+          "following_count": 14,
+          "like_count": 671,
+          "listed_count": 3,
+          "media_count": 32,
+          "tweet_count": 387
+        },
+        "url": "",
+        "username": "JOjEQfAzEc15589",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

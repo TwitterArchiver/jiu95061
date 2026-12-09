@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1749512000340942848",
+    "conversation_id": "2122311893356622007",
+    "created_at": "2026-11-16T12:52:40.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T13:52:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122311893356622007"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/HaruYukii0421/…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/HaruYukii0421/status/2120848214530379846",
+          "start": 11,
+          "url": "https://t.co/d7yAMcbHi2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122311893356622007",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120848214530379846",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "他们全都该死全该死！ https://t.co/d7yAMcbHi2"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1749512000340942848",
+        "conversation_id": "2122311893356622007",
+        "created_at": "2026-11-16T12:52:40.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T13:52:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122311893356622007"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/HaruYukii0421/…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/HaruYukii0421/status/2120848214530379846",
+              "start": 11,
+              "url": "https://t.co/d7yAMcbHi2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122311893356622007",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120848214530379846",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "他们全都该死全该死！ https://t.co/d7yAMcbHi2"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1987805389904396288",
+        "conversation_id": "2120848214530379846",
+        "created_at": "2026-11-12T11:56:32.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T12:56:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120848214530379846"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120848214530379846",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 56,
+          "impression_count": 66155,
+          "like_count": 1525,
+          "quote_count": 17,
+          "reply_count": 64,
+          "retweet_count": 108
+        },
+        "reply_settings": "everyone",
+        "text": "如果你在抖音发视频不小心露出自残或者类似自残留下的疤痕 弹幕会出现“注意看作者的手”“改花刀？”然后就是“脖子吃醋了”“猪蹄改花刀图片”“电锯图片”“爱死死去”接着骂你“真的有病的人才不会露出来”“我不骂你不是白割了吗”“不想被骂你就别给我们看啊”“自己都不尊重自己的身体了我们还尊重作者干什么”"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-22T19:19:11.000Z",
+        "description": "🐰千花瞳👁️/intp/双相ii型/退学女高/自伤/od/m/顺女友跨/账号会发裸照 血图⚠️//家里不给生活费我没饭吃\n🚪：52/66/88/188/520/1314 66以上开朋友圈。\n略懂药理\n💕想入的可以私我要赞赏码/支付宝口令也支持 谢谢爸爸\n谢谢关注喵\n门槛or普通转账都是不退的！",
+        "id": "1749512000340942848",
+        "is_identity_verified": false,
+        "location": "在你身边",
+        "most_recent_tweet_id": "2122311893356622007",
+        "name": "千花瞳🐹",
+        "pinned_tweet_id": "2116891194303414681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1749512000340942848/1776887226",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116565075524001792/K76rYUq2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1423,
+          "following_count": 232,
+          "like_count": 1278,
+          "listed_count": 1,
+          "media_count": 329,
+          "tweet_count": 2067
+        },
+        "url": "",
+        "username": "jiu95061",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-10T08:52:10.000Z",
+        "description": "=迟羊\n🔪💊❤️\n查成分回fo",
+        "id": "1987805389904396288",
+        "is_identity_verified": false,
+        "location": "请输入文本",
+        "most_recent_tweet_id": "2122269454742749596",
+        "name": "迟羊",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987805389904396288/1785696784",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073347565870059520/NVJw553W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 983,
+          "following_count": 730,
+          "like_count": 22098,
+          "listed_count": 1,
+          "media_count": 44,
+          "tweet_count": 1501
+        },
+        "url": "",
+        "username": "HaruYukii0421",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

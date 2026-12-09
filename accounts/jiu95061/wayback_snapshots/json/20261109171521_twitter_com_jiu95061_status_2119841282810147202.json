@@ -1,0 +1,206 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1749512000340942848",
+    "conversation_id": "2119736612305408438",
+    "created_at": "2026-11-09T17:15:21.000Z",
+    "display_text_range": [
+      9,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T18:15:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119841282810147202"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "856389498921406464",
+          "start": 0,
+          "username": "qi23556"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119841282810147202",
+    "in_reply_to_user_id": "856389498921406464",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119736612305408438",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qi23556 新鲜感"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1749512000340942848",
+        "conversation_id": "2119736612305408438",
+        "created_at": "2026-11-09T17:15:21.000Z",
+        "display_text_range": [
+          9,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T18:15:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119841282810147202"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "856389498921406464",
+              "start": 0,
+              "username": "qi23556"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119841282810147202",
+        "in_reply_to_user_id": "856389498921406464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119736612305408438",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qi23556 新鲜感"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "856389498921406464",
+        "conversation_id": "2119736612305408438",
+        "created_at": "2026-11-09T10:19:25.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T11:19:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119736612305408438"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119736612305408438",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 44068,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 60,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "不懂就问：\n\n女人的下面不都差不多吗\n\n为什么男人还要出轨？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-22T19:19:11.000Z",
+        "description": "🐰千花瞳👁️/intp/双相ii型/退学女高/自伤/od/m/顺女友跨/账号会发裸照 血图⚠️//家里不给生活费我没饭吃\n🚪：52/66/88/188/520/1314 66以上开朋友圈。\n略懂药理\n💕想入的可以私我要赞赏码/支付宝口令也支持 谢谢爸爸\n谢谢关注喵\n门槛or普通转账都是不退的！",
+        "id": "1749512000340942848",
+        "is_identity_verified": false,
+        "location": "在你身边",
+        "most_recent_tweet_id": "2119841282810147202",
+        "name": "千花瞳🐹",
+        "pinned_tweet_id": "2116891194303414681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1749512000340942848/1776887226",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116565075524001792/K76rYUq2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1426,
+          "following_count": 232,
+          "like_count": 1267,
+          "listed_count": 0,
+          "media_count": 326,
+          "tweet_count": 2040
+        },
+        "url": "",
+        "username": "jiu95061",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-04-24T06:09:02.000Z",
+        "description": "宠粉",
+        "id": "856389498921406464",
+        "is_identity_verified": false,
+        "location": "2.59km",
+        "most_recent_tweet_id": "2119742303602680291",
+        "name": "沈芊芊",
+        "pinned_tweet_id": "2118975986809422030",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/856389498921406464/1789489751",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099898284848627712/KMHJxsGq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4007,
+          "following_count": 1796,
+          "like_count": 6924,
+          "listed_count": 6,
+          "media_count": 639,
+          "tweet_count": 5151
+        },
+        "url": "",
+        "username": "qi23556",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

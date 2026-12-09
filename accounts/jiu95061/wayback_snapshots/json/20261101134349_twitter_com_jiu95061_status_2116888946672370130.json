@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116888377215860736",
+        "3_2116888377203331073"
+      ]
+    },
+    "author_id": "1749512000340942848",
+    "conversation_id": "2116888946672370130",
+    "created_at": "2026-11-01T13:43:49.000Z",
+    "display_text_range": [
+      0,
+      126
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T14:43:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116888946672370130"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 110,
+          "start": 106,
+          "tag": "门槛妹"
+        },
+        {
+          "end": 117,
+          "start": 111,
+          "tag": "地雷系女子"
+        },
+        {
+          "end": 122,
+          "start": 118,
+          "tag": "门槛姐"
+        },
+        {
+          "end": 126,
+          "start": 123,
+          "tag": "小狗"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/KQ3wD5GvQS",
+          "end": 150,
+          "expanded_url": "https://x.com/jiu95061/status/2116888946672370130/photo/1",
+          "media_key": "3_2116888377215860736",
+          "start": 127,
+          "url": "https://t.co/KQ3wD5GvQS"
+        },
+        {
+          "display_url": "pic.x.com/KQ3wD5GvQS",
+          "end": 150,
+          "expanded_url": "https://x.com/jiu95061/status/2116888946672370130/photo/1",
+          "media_key": "3_2116888377203331073",
+          "start": 127,
+          "url": "https://t.co/KQ3wD5GvQS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116888946672370130",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116888377215860736"
+      },
+      {
+        "media_key": "3_2116888377203331073"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "千花瞳，🚪52/88/128/188/520\n🚪越高越喜欢你哦 更新提前看 情绪价值更高 52以上开朋友圈 平时欢迎闲聊哦。可以做情感树洞or一点od问题都可以找我(๑‾ ꇴ ‾๑)\n家里断供只能收门槛了TvT\n#门槛妹 #地雷系女子 #门槛姐 #小狗 https://t.co/KQ3wD5GvQS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2116888377215860736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWCyw2kawAAvP33.jpg",
+        "width": 2047
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2116888377203331073",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWCyw2hbkAEco8x.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116888377215860736",
+            "3_2116888377203331073"
+          ]
+        },
+        "author_id": "1749512000340942848",
+        "conversation_id": "2116888946672370130",
+        "created_at": "2026-11-01T13:43:49.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T14:43:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116888946672370130"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 110,
+              "start": 106,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 117,
+              "start": 111,
+              "tag": "地雷系女子"
+            },
+            {
+              "end": 122,
+              "start": 118,
+              "tag": "门槛姐"
+            },
+            {
+              "end": 126,
+              "start": 123,
+              "tag": "小狗"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/KQ3wD5GvQS",
+              "end": 150,
+              "expanded_url": "https://x.com/jiu95061/status/2116888946672370130/photo/1",
+              "media_key": "3_2116888377215860736",
+              "start": 127,
+              "url": "https://t.co/KQ3wD5GvQS"
+            },
+            {
+              "display_url": "pic.x.com/KQ3wD5GvQS",
+              "end": 150,
+              "expanded_url": "https://x.com/jiu95061/status/2116888946672370130/photo/1",
+              "media_key": "3_2116888377203331073",
+              "start": 127,
+              "url": "https://t.co/KQ3wD5GvQS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116888946672370130",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116888377215860736"
+          },
+          {
+            "media_key": "3_2116888377203331073"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "千花瞳，🚪52/88/128/188/520\n🚪越高越喜欢你哦 更新提前看 情绪价值更高 52以上开朋友圈 平时欢迎闲聊哦。可以做情感树洞or一点od问题都可以找我(๑‾ ꇴ ‾๑)\n家里断供只能收门槛了TvT\n#门槛妹 #地雷系女子 #门槛姐 #小狗 https://t.co/KQ3wD5GvQS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-22T19:19:11.000Z",
+        "description": "🐰千花瞳👁️/intp/双相ii型/退学女高/自伤/od/m/顺女友跨/账号会发裸照 血图⚠️//家里不给生活费我没饭吃\n🚪：52/66/88/188/520/1314 66以上开朋友圈。\n略懂药理\n💕想入的可以私我要赞赏码/支付宝口令也支持 谢谢爸爸\n谢谢关注喵\n门槛or普通转账都是不退的！",
+        "id": "1749512000340942848",
+        "is_identity_verified": false,
+        "location": "在你身边",
+        "most_recent_tweet_id": "2116888946672370130",
+        "name": "千花瞳🐹",
+        "pinned_tweet_id": "1816715704852447677",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1749512000340942848/1776887226",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116565075524001792/K76rYUq2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1347,
+          "following_count": 227,
+          "like_count": 1262,
+          "listed_count": 0,
+          "media_count": 324,
+          "tweet_count": 2010
+        },
+        "url": "",
+        "username": "jiu95061",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

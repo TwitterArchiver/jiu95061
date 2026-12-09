@@ -1,0 +1,510 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108875357470568448",
+        "3_2108875358430973953",
+        "3_2108875358384832513",
+        "3_2108875358410063872"
+      ],
+      "media_source_tweet_id": [
+        "2108875659003236419",
+        "2108875659003236419",
+        "2108875659003236419",
+        "2108875659003236419"
+      ]
+    },
+    "author_id": "1749512000340942848",
+    "conversation_id": "2116039800411308139",
+    "created_at": "2026-10-30T05:29:37.000Z",
+    "display_text_range": [
+      0,
+      103
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T06:29:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116039800411308139"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 57,
+          "start": 53,
+          "tag": "门槛妹"
+        },
+        {
+          "end": 62,
+          "start": 58,
+          "tag": "地雷系"
+        },
+        {
+          "end": 66,
+          "start": 63,
+          "tag": "穿孔"
+        },
+        {
+          "end": 70,
+          "start": 67,
+          "tag": "分舌"
+        },
+        {
+          "end": 75,
+          "start": 72,
+          "tag": "纯绿"
+        },
+        {
+          "end": 79,
+          "start": 76,
+          "tag": "半绿"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1360993383683006465",
+          "start": 3,
+          "username": "hikari285"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/N4nnnW4pqx",
+          "end": 103,
+          "expanded_url": "https://x.com/hikari285/status/2108875659003236419/photo/1",
+          "media_key": "3_2108875357470568448",
+          "start": 80,
+          "url": "https://t.co/N4nnnW4pqx"
+        },
+        {
+          "display_url": "pic.x.com/N4nnnW4pqx",
+          "end": 103,
+          "expanded_url": "https://x.com/hikari285/status/2108875659003236419/photo/1",
+          "media_key": "3_2108875358430973953",
+          "start": 80,
+          "url": "https://t.co/N4nnnW4pqx"
+        },
+        {
+          "display_url": "pic.x.com/N4nnnW4pqx",
+          "end": 103,
+          "expanded_url": "https://x.com/hikari285/status/2108875659003236419/photo/1",
+          "media_key": "3_2108875358384832513",
+          "start": 80,
+          "url": "https://t.co/N4nnnW4pqx"
+        },
+        {
+          "display_url": "pic.x.com/N4nnnW4pqx",
+          "end": 103,
+          "expanded_url": "https://x.com/hikari285/status/2108875659003236419/photo/1",
+          "media_key": "3_2108875358410063872",
+          "start": 80,
+          "url": "https://t.co/N4nnnW4pqx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116039800411308139",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108875357470568448"
+      },
+      {
+        "media_key": "3_2108875358430973953"
+      },
+      {
+        "media_key": "3_2108875358384832513"
+      },
+      {
+        "media_key": "3_2108875358410063872"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108875659003236419",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hikari285: 有来我们🚪哥🚪妹群一起玩的嘛？男生🧧进，女生验证进哦\n详细可私信或扫码咨询\n#门槛妹 #地雷系 #穿孔 #分舌 \n#纯绿 #半绿 https://t.co/N4nnnW4pqx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 820,
+        "media_key": "3_2108875357470568448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUQ69t2bsAAmIU3.jpg",
+        "width": 996
+      },
+      {
+        "height": 1948,
+        "media_key": "3_2108875358430973953",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUQ69xbaUAE4cLF.jpg",
+        "width": 1076
+      },
+      {
+        "height": 1936,
+        "media_key": "3_2108875358384832513",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUQ69xQaQAEPwpQ.jpg",
+        "width": 1068
+      },
+      {
+        "height": 1952,
+        "media_key": "3_2108875358410063872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUQ69xWbQAAPU5Y.jpg",
+        "width": 1076
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108875357470568448",
+            "3_2108875358430973953",
+            "3_2108875358384832513",
+            "3_2108875358410063872"
+          ],
+          "media_source_tweet_id": [
+            "2108875659003236419",
+            "2108875659003236419",
+            "2108875659003236419",
+            "2108875659003236419"
+          ]
+        },
+        "author_id": "1749512000340942848",
+        "conversation_id": "2116039800411308139",
+        "created_at": "2026-10-30T05:29:37.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T06:29:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116039800411308139"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 57,
+              "start": 53,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 62,
+              "start": 58,
+              "tag": "地雷系"
+            },
+            {
+              "end": 66,
+              "start": 63,
+              "tag": "穿孔"
+            },
+            {
+              "end": 70,
+              "start": 67,
+              "tag": "分舌"
+            },
+            {
+              "end": 75,
+              "start": 72,
+              "tag": "纯绿"
+            },
+            {
+              "end": 79,
+              "start": 76,
+              "tag": "半绿"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1360993383683006465",
+              "start": 3,
+              "username": "hikari285"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/N4nnnW4pqx",
+              "end": 103,
+              "expanded_url": "https://x.com/hikari285/status/2108875659003236419/photo/1",
+              "media_key": "3_2108875357470568448",
+              "start": 80,
+              "url": "https://t.co/N4nnnW4pqx"
+            },
+            {
+              "display_url": "pic.x.com/N4nnnW4pqx",
+              "end": 103,
+              "expanded_url": "https://x.com/hikari285/status/2108875659003236419/photo/1",
+              "media_key": "3_2108875358430973953",
+              "start": 80,
+              "url": "https://t.co/N4nnnW4pqx"
+            },
+            {
+              "display_url": "pic.x.com/N4nnnW4pqx",
+              "end": 103,
+              "expanded_url": "https://x.com/hikari285/status/2108875659003236419/photo/1",
+              "media_key": "3_2108875358384832513",
+              "start": 80,
+              "url": "https://t.co/N4nnnW4pqx"
+            },
+            {
+              "display_url": "pic.x.com/N4nnnW4pqx",
+              "end": 103,
+              "expanded_url": "https://x.com/hikari285/status/2108875659003236419/photo/1",
+              "media_key": "3_2108875358410063872",
+              "start": 80,
+              "url": "https://t.co/N4nnnW4pqx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116039800411308139",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108875357470568448"
+          },
+          {
+            "media_key": "3_2108875358430973953"
+          },
+          {
+            "media_key": "3_2108875358384832513"
+          },
+          {
+            "media_key": "3_2108875358410063872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108875659003236419",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hikari285: 有来我们🚪哥🚪妹群一起玩的嘛？男生🧧进，女生验证进哦\n详细可私信或扫码咨询\n#门槛妹 #地雷系 #穿孔 #分舌 \n#纯绿 #半绿 https://t.co/N4nnnW4pqx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108875357470568448",
+            "3_2108875358430973953",
+            "3_2108875358384832513",
+            "3_2108875358410063872"
+          ]
+        },
+        "author_id": "1360993383683006465",
+        "conversation_id": "2108875659003236419",
+        "created_at": "2026-10-10T11:01:52.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T12:01:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108875659003236419"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 42,
+              "start": 38,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 47,
+              "start": 43,
+              "tag": "地雷系"
+            },
+            {
+              "end": 51,
+              "start": 48,
+              "tag": "穿孔"
+            },
+            {
+              "end": 55,
+              "start": 52,
+              "tag": "分舌"
+            },
+            {
+              "end": 60,
+              "start": 57,
+              "tag": "纯绿"
+            },
+            {
+              "end": 64,
+              "start": 61,
+              "tag": "半绿"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/N4nnnW4pqx",
+              "end": 88,
+              "expanded_url": "https://x.com/hikari285/status/2108875659003236419/photo/1",
+              "media_key": "3_2108875357470568448",
+              "start": 65,
+              "url": "https://t.co/N4nnnW4pqx"
+            },
+            {
+              "display_url": "pic.x.com/N4nnnW4pqx",
+              "end": 88,
+              "expanded_url": "https://x.com/hikari285/status/2108875659003236419/photo/1",
+              "media_key": "3_2108875358430973953",
+              "start": 65,
+              "url": "https://t.co/N4nnnW4pqx"
+            },
+            {
+              "display_url": "pic.x.com/N4nnnW4pqx",
+              "end": 88,
+              "expanded_url": "https://x.com/hikari285/status/2108875659003236419/photo/1",
+              "media_key": "3_2108875358384832513",
+              "start": 65,
+              "url": "https://t.co/N4nnnW4pqx"
+            },
+            {
+              "display_url": "pic.x.com/N4nnnW4pqx",
+              "end": 88,
+              "expanded_url": "https://x.com/hikari285/status/2108875659003236419/photo/1",
+              "media_key": "3_2108875358410063872",
+              "start": 65,
+              "url": "https://t.co/N4nnnW4pqx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108875659003236419",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108875357470568448"
+          },
+          {
+            "media_key": "3_2108875358430973953"
+          },
+          {
+            "media_key": "3_2108875358384832513"
+          },
+          {
+            "media_key": "3_2108875358410063872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1293,
+          "like_count": 4,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "有来我们🚪哥🚪妹群一起玩的嘛？男生🧧进，女生验证进哦\n详细可私信或扫码咨询\n#门槛妹 #地雷系 #穿孔 #分舌 \n#纯绿 #半绿 https://t.co/N4nnnW4pqx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-22T19:19:11.000Z",
+        "description": "🐰千花瞳👁️/intp/双相ii型/退学女高/自伤/od/m/顺女友跨/账号会发裸照 血图⚠️//家里不给生活费我没饭吃\n🚪：52/66/88/188/520/1314 66以上开朋友圈。\n略懂药理\n💕想入的可以私我要赞赏码/支付宝口令也支持 谢谢爸爸\n谢谢关注喵\n门槛or普通转账都是不退的！",
+        "id": "1749512000340942848",
+        "is_identity_verified": false,
+        "location": "在你身边",
+        "most_recent_tweet_id": "2116039800411308139",
+        "name": "千花瞳🐹",
+        "pinned_tweet_id": "1816715704852447677",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1749512000340942848/1776887226",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116007529352466432/EsoqimiN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1342,
+          "following_count": 228,
+          "like_count": 1258,
+          "listed_count": 0,
+          "media_count": 321,
+          "tweet_count": 2003
+        },
+        "url": "",
+        "username": "jiu95061",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-14T16:44:52.000Z",
+        "description": "药学工作/兴趣广泛/S/小⭕️微大\nod/喜欢地雷系和有疤痕的绝对领域",
+        "id": "1360993383683006465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113276213125173715",
+        "name": "Hikaru285",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950432803302043649/qJ03GZum_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 315,
+          "following_count": 2123,
+          "like_count": 515,
+          "listed_count": 5,
+          "media_count": 21,
+          "tweet_count": 237
+        },
+        "url": "",
+        "username": "hikari285",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

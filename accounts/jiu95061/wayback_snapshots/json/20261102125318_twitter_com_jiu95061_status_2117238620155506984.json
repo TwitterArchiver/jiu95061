@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1749512000340942848",
+    "conversation_id": "2117231562152706251",
+    "created_at": "2026-11-02T12:53:18.000Z",
+    "display_text_range": [
+      13,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T13:53:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117238620155506984"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2087561567105851393",
+          "start": 0,
+          "username": "SnowTTjjhbb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117238620155506984",
+    "in_reply_to_user_id": "2087561567105851393",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117231562152706251",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SnowTTjjhbb 你咋不给我看呜呜呜"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2285,
+        "media_key": "3_2117231395361992704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHqvIvbMAAiUm9.jpg",
+        "width": 3705
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1749512000340942848",
+        "conversation_id": "2117231562152706251",
+        "created_at": "2026-11-02T12:53:18.000Z",
+        "display_text_range": [
+          13,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T13:53:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117238620155506984"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2087561567105851393",
+              "start": 0,
+              "username": "SnowTTjjhbb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117238620155506984",
+        "in_reply_to_user_id": "2087561567105851393",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117231562152706251",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SnowTTjjhbb 你咋不给我看呜呜呜"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117231395361992704"
+          ]
+        },
+        "author_id": "2087561567105851393",
+        "conversation_id": "2117231562152706251",
+        "created_at": "2026-11-02T12:25:15.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T13:25:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117231562152706251"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yPwjVIcCFn",
+              "end": 34,
+              "expanded_url": "https://x.com/SnowTTjjhbb/status/2117231562152706251/photo/1",
+              "media_key": "3_2117231395361992704",
+              "start": 11,
+              "url": "https://t.co/yPwjVIcCFn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117231562152706251",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117231395361992704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 22,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "万一我是个好女孩呢！ https://t.co/yPwjVIcCFn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-22T19:19:11.000Z",
+        "description": "🐰千花瞳👁️/intp/双相ii型/退学女高/自伤/od/m/顺女友跨/账号会发裸照 血图⚠️//家里不给生活费我没饭吃\n🚪：52/66/88/188/520/1314 66以上开朋友圈。\n略懂药理\n💕想入的可以私我要赞赏码/支付宝口令也支持 谢谢爸爸\n谢谢关注喵\n门槛or普通转账都是不退的！",
+        "id": "1749512000340942848",
+        "is_identity_verified": false,
+        "location": "在你身边",
+        "most_recent_tweet_id": "2117238620155506984",
+        "name": "千花瞳🐹",
+        "pinned_tweet_id": "2116891194303414681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1749512000340942848/1776887226",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116565075524001792/K76rYUq2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1351,
+          "following_count": 228,
+          "like_count": 1263,
+          "listed_count": 0,
+          "media_count": 324,
+          "tweet_count": 2013
+        },
+        "url": "",
+        "username": "jiu95061",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-12T15:28:27.000Z",
+        "description": "请长假的缺爱逼不接🚪了买断了qq也用不了了",
+        "id": "2087561567105851393",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117238472138441050",
+        "name": "你的真心太過廉價",
+        "pinned_tweet_id": "2087575575926034731",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2087561567105851393/1786555005",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117066431414280192/6c26hxut_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24,
+          "following_count": 22,
+          "like_count": 2507,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 87
+        },
+        "url": "",
+        "username": "SnowTTjjhbb",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

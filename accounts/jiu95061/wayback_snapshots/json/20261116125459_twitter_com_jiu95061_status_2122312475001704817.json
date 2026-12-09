@@ -1,0 +1,475 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1759588897640640512"
+      ],
+      "media_source_tweet_id": [
+        "1759588957069730069"
+      ]
+    },
+    "author_id": "1749512000340942848",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2122312475001704817",
+    "created_at": "2026-11-16T12:54:59.000Z",
+    "display_text_range": [
+      0,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T13:54:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122312475001704817"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1366651906043559937",
+          "start": 3,
+          "username": "anomalokariz"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/QSSs83gGPU",
+          "end": 80,
+          "expanded_url": "https://x.com/flopimidias/status/1759588957069730069/video/1",
+          "media_key": "7_1759588897640640512",
+          "start": 57,
+          "url": "https://t.co/QSSs83gGPU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122312475001704817",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "7_1759588897640640512"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 486
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122115449144115414",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @anomalokariz: \"Cómo te ves en diez años?\"\nYo mañana: https://t.co/QSSs83gGPU"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 34898,
+        "height": 720,
+        "media_key": "7_1759588897640640512",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1759588897640640512/pu/img/0MYUSdC47E4ZZvft.jpg",
+        "public_metrics": {
+          "view_count": 1206231
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1759588897640640512/pu/vid/avc1/456x270/W9AKZ1R3BNILVmo6.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1759588897640640512/pu/vid/avc1/608x360/CtK-pC-Rf6sEGwfs.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1759588897640640512/pu/vid/avc1/1216x720/bTrNYhUL6AU3G4yc.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1759588897640640512/pu/pl/GKkX7MB3jAPVyVXr.m3u8?tag=12"
+          }
+        ],
+        "width": 1216
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1759588897640640512"
+          ],
+          "media_source_tweet_id": [
+            "1759588957069730069"
+          ]
+        },
+        "author_id": "1749512000340942848",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122312475001704817",
+        "created_at": "2026-11-16T12:54:59.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T13:54:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122312475001704817"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1366651906043559937",
+              "start": 3,
+              "username": "anomalokariz"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QSSs83gGPU",
+              "end": 80,
+              "expanded_url": "https://x.com/flopimidias/status/1759588957069730069/video/1",
+              "media_key": "7_1759588897640640512",
+              "start": 57,
+              "url": "https://t.co/QSSs83gGPU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122312475001704817",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "7_1759588897640640512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 486
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122115449144115414",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @anomalokariz: \"Cómo te ves en diez años?\"\nYo mañana: https://t.co/QSSs83gGPU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1759588897640640512"
+          ],
+          "media_source_tweet_id": [
+            "1759588957069730069"
+          ]
+        },
+        "author_id": "1366651906043559937",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122115449144115414",
+        "created_at": "2026-11-15T23:52:04.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T00:52:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122115449144115414"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QSSs83gGPU",
+              "end": 62,
+              "expanded_url": "https://x.com/flopimidias/status/1759588957069730069/video/1",
+              "media_key": "7_1759588897640640512",
+              "start": 39,
+              "url": "https://t.co/QSSs83gGPU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122115449144115414",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "7_1759588897640640512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 83,
+          "impression_count": 10440,
+          "like_count": 1412,
+          "quote_count": 3,
+          "reply_count": 3,
+          "retweet_count": 486
+        },
+        "reply_settings": "everyone",
+        "text": "\"Cómo te ves en diez años?\"\nYo mañana: https://t.co/QSSs83gGPU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1759588897640640512"
+          ]
+        },
+        "author_id": "1489012250358788096",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1404909205924966400",
+              "name": "Doki Doki Literature Club"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1311309260597329921",
+              "name": "Visual novels"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1404909205924966400",
+              "name": "Doki Doki Literature Club"
+            }
+          }
+        ],
+        "conversation_id": "1759588957069730069",
+        "created_at": "2024-02-19T14:41:13.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2024-02-19T15:41:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1759588957069730069"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LDD3EKGOT9",
+              "end": 119,
+              "expanded_url": "https://x.com/flopimidias/status/1759588957069730069/video/1",
+              "media_key": "7_1759588897640640512",
+              "start": 96,
+              "url": "https://t.co/LDD3EKGOT9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1759588957069730069",
+        "lang": "ro",
+        "media_metadata": [
+          {
+            "media_key": "7_1759588897640640512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 352,
+          "impression_count": 1748092,
+          "like_count": 326,
+          "quote_count": 11,
+          "reply_count": 5,
+          "retweet_count": 83
+        },
+        "reply_settings": "everyone",
+        "text": "sayori do doki doki literature club ddlc enforcada morta smtou cena de morte morreu death scene https://t.co/LDD3EKGOT9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-22T19:19:11.000Z",
+        "description": "🐰千花瞳👁️/intp/双相ii型/退学女高/自伤/od/m/顺女友跨/账号会发裸照 血图⚠️//家里不给生活费我没饭吃\n🚪：52/66/88/188/520/1314 66以上开朋友圈。\n略懂药理\n💕想入的可以私我要赞赏码/支付宝口令也支持 谢谢爸爸\n谢谢关注喵\n门槛or普通转账都是不退的！",
+        "id": "1749512000340942848",
+        "is_identity_verified": false,
+        "location": "在你身边",
+        "most_recent_tweet_id": "2122312475001704817",
+        "name": "千花瞳🐹",
+        "pinned_tweet_id": "2116891194303414681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1749512000340942848/1776887226",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116565075524001792/K76rYUq2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1423,
+          "following_count": 232,
+          "like_count": 1280,
+          "listed_count": 1,
+          "media_count": 329,
+          "tweet_count": 2069
+        },
+        "url": "",
+        "username": "jiu95061",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-02T07:30:21.000Z",
+        "description": "loona gwsn exo jjba malice mizer persona enjoyer 4life\nhe || 19 || 🇨🇱",
+        "id": "1366651906043559937",
+        "is_identity_verified": false,
+        "location": "saw artms 01/12",
+        "most_recent_tweet_id": "2122265945888510022",
+        "name": "ale",
+        "pinned_tweet_id": "2121764636353593515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1366651906043559937/1789180518",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111810784363692032/Dk36wBaZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 56,
+          "following_count": 223,
+          "like_count": 199301,
+          "listed_count": 0,
+          "media_count": 1088,
+          "tweet_count": 11060
+        },
+        "url": "",
+        "username": "anomalokariz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

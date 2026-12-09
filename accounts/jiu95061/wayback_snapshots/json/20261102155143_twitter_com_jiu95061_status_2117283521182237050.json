@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1749512000340942848",
+    "conversation_id": "2117283521182237050",
+    "created_at": "2026-11-02T15:51:43.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T16:51:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117283521182237050"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/qht080816/stat…",
+          "end": 44,
+          "expanded_url": "https://twitter.com/qht080816/status/2117279772439109835",
+          "start": 21,
+          "url": "https://t.co/qYrFVSqsd7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117283521182237050",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117279772439109835",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我换号啦！这个号没有流量 求互fo互转😭 https://t.co/qYrFVSqsd7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2176,
+        "media_key": "3_2117279214814781440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWIWOmFaYAAGYmF.jpg",
+        "width": 2176
+      },
+      {
+        "height": 3582,
+        "media_key": "3_2117279214772875266",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWIWOl7a8AIeHMP.jpg",
+        "width": 3582
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1749512000340942848",
+        "conversation_id": "2117283521182237050",
+        "created_at": "2026-11-02T15:51:43.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T16:51:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117283521182237050"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/qht080816/stat…",
+              "end": 44,
+              "expanded_url": "https://twitter.com/qht080816/status/2117279772439109835",
+              "start": 21,
+              "url": "https://t.co/qYrFVSqsd7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117283521182237050",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117279772439109835",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我换号啦！这个号没有流量 求互fo互转😭 https://t.co/qYrFVSqsd7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117279214814781440",
+            "3_2117279214772875266"
+          ]
+        },
+        "author_id": "2117257499288244224",
+        "conversation_id": "2117279772439109835",
+        "created_at": "2026-11-02T15:36:49.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T16:36:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117279772439109835"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 36,
+              "start": 32,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 40,
+              "start": 37,
+              "tag": "日系"
+            },
+            {
+              "end": 47,
+              "start": 41,
+              "tag": "地雷系女子"
+            },
+            {
+              "end": 51,
+              "start": 48,
+              "tag": "门槛"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jkYNsTUow8",
+              "end": 75,
+              "expanded_url": "https://x.com/qht080816/status/2117279772439109835/photo/1",
+              "media_key": "3_2117279214814781440",
+              "start": 52,
+              "url": "https://t.co/jkYNsTUow8"
+            },
+            {
+              "display_url": "pic.x.com/jkYNsTUow8",
+              "end": 75,
+              "expanded_url": "https://x.com/qht080816/status/2117279772439109835/photo/1",
+              "media_key": "3_2117279214772875266",
+              "start": 52,
+              "url": "https://t.co/jkYNsTUow8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117279772439109835",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117279214814781440"
+          },
+          {
+            "media_key": "3_2117279214772875266"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我换号了呀那个号没流量 好饿好饿求入门吃饭饭🥺🥺（有福利掉落） #门槛妹 #日系\n#地雷系女子 #门槛 https://t.co/jkYNsTUow8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-22T19:19:11.000Z",
+        "description": "🐰千花瞳👁️/intp/双相ii型/退学女高/自伤/od/m/顺女友跨/账号会发裸照 血图⚠️//家里不给生活费我没饭吃\n🚪：52/66/88/188/520/1314 66以上开朋友圈。\n略懂药理\n💕想入的可以私我要赞赏码/支付宝口令也支持 谢谢爸爸\n谢谢关注喵\n门槛or普通转账都是不退的！",
+        "id": "1749512000340942848",
+        "is_identity_verified": false,
+        "location": "在你身边",
+        "most_recent_tweet_id": "2117283521182237050",
+        "name": "千花瞳🐹",
+        "pinned_tweet_id": "2116891194303414681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1749512000340942848/1776887226",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116565075524001792/K76rYUq2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1352,
+          "following_count": 231,
+          "like_count": 1263,
+          "listed_count": 0,
+          "media_count": 324,
+          "tweet_count": 2017
+        },
+        "url": "",
+        "username": "jiu95061",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-02T14:10:24.000Z",
+        "description": "喜欢我可以入🚪（图包 52/88/128/188/520",
+        "id": "2117257499288244224",
+        "is_identity_verified": false,
+        "location": "0.5km",
+        "most_recent_tweet_id": "2117281112183709708",
+        "name": "真奈啊奈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2117257499288244224/1793629033",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117258359581896704/pmHrUcVU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 0,
+          "like_count": 4,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 3
+        },
+        "url": "",
+        "username": "qht080816",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1749512000340942848",
+    "conversation_id": "2120588980215582867",
+    "created_at": "2026-11-12T16:30:22.000Z",
+    "display_text_range": [
+      11,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T17:30:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120917127700021400"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1951283342805999618",
+          "start": 0,
+          "username": "Yu8899888"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120917127700021400",
+    "in_reply_to_user_id": "1951283342805999618",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120588980215582867",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yu8899888 不露脸 如果这个男人是人类的话不会拿这个作为把柄只有偏执狂才会这样"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1749512000340942848",
+        "conversation_id": "2120588980215582867",
+        "created_at": "2026-11-12T16:30:22.000Z",
+        "display_text_range": [
+          11,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T17:30:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120917127700021400"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1951283342805999618",
+              "start": 0,
+              "username": "Yu8899888"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120917127700021400",
+        "in_reply_to_user_id": "1951283342805999618",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120588980215582867",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yu8899888 不露脸 如果这个男人是人类的话不会拿这个作为把柄只有偏执狂才会这样"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1951283342805999618",
+        "conversation_id": "2120588980215582867",
+        "created_at": "2026-11-11T18:46:26.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T19:46:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120588980215582867"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120588980215582867",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 92,
+          "impression_count": 736701,
+          "like_count": 1478,
+          "quote_count": 6,
+          "reply_count": 342,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "为啥你们会拍do视频啊，分手了不都是把柄么，被到处乱发了怎么办"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-22T19:19:11.000Z",
+        "description": "🐰千花瞳👁️/intp/双相ii型/退学女高/自伤/od/m/顺女友跨/账号会发裸照 血图⚠️//家里不给生活费我没饭吃\n🚪：52/66/88/188/520/1314 66以上开朋友圈。\n略懂药理\n💕想入的可以私我要赞赏码/支付宝口令也支持 谢谢爸爸\n谢谢关注喵\n门槛or普通转账都是不退的！",
+        "id": "1749512000340942848",
+        "is_identity_verified": false,
+        "location": "在你身边",
+        "most_recent_tweet_id": "2120917127700021400",
+        "name": "千花瞳🐹",
+        "pinned_tweet_id": "2116891194303414681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1749512000340942848/1776887226",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116565075524001792/K76rYUq2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1427,
+          "following_count": 232,
+          "like_count": 1272,
+          "listed_count": 1,
+          "media_count": 328,
+          "tweet_count": 2060
+        },
+        "url": "",
+        "username": "jiu95061",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-01T14:06:49.000Z",
+        "description": "重生 大号@ckyoa9",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 5,
+                "username": "ckyoa9"
+              }
+            ]
+          }
+        },
+        "id": "1951283342805999618",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120914943851802957",
+        "name": "Yu",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115345443282702336/9_jebF2d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1252,
+          "following_count": 2,
+          "like_count": 30,
+          "listed_count": 1,
+          "media_count": 19,
+          "tweet_count": 33
+        },
+        "url": "",
+        "username": "Yu8899888",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

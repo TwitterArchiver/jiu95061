@@ -1,0 +1,184 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_2108967011959394304"
+      ]
+    },
+    "author_id": "1749512000340942848",
+    "conversation_id": "2108967156843233584",
+    "created_at": "2026-10-10T17:05:27.000Z",
+    "display_text_range": [
+      0,
+      1
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T18:05:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108967156843233584"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/lo8VibeoEN",
+          "end": 25,
+          "expanded_url": "https://x.com/jiu95061/status/2108967156843233584/video/1",
+          "media_key": "7_2108967011959394304",
+          "start": 2,
+          "url": "https://t.co/lo8VibeoEN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108967156843233584",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "7_2108967011959394304"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "额 https://t.co/lo8VibeoEN"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10077,
+        "height": 1280,
+        "media_key": "7_2108967011959394304",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2108967011959394304/pu/img/FXtP2CBnyOuahtOT.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2108967011959394304/pu/vid/avc1/320x568/fUHKnxQGXM4-WSjT.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2108967011959394304/pu/vid/avc1/480x852/dUj3NBoYpzNagJ7_.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2108967011959394304/pu/vid/avc1/720x1280/GXbkAWKOC7wHBwWy.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/2108967011959394304/pu/pl/qLfB5k9vOxNV0u-5.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_2108967011959394304"
+          ]
+        },
+        "author_id": "1749512000340942848",
+        "conversation_id": "2108967156843233584",
+        "created_at": "2026-10-10T17:05:27.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T18:05:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108967156843233584"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lo8VibeoEN",
+              "end": 25,
+              "expanded_url": "https://x.com/jiu95061/status/2108967156843233584/video/1",
+              "media_key": "7_2108967011959394304",
+              "start": 2,
+              "url": "https://t.co/lo8VibeoEN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108967156843233584",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "7_2108967011959394304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "额 https://t.co/lo8VibeoEN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-22T19:19:11.000Z",
+        "description": "🐰千花瞳👁️/intp/双相ii型/退学女高/自伤/od/m/顺女友跨/账号会发裸照 血图⚠️//家里不给生活费我没饭吃\n🚪：52/66/88/188/520/1314 66以上开朋友圈。\n略懂药理\n💕想入的可以私我要赞赏码/支付宝口令也支持 谢谢爸爸\n谢谢关注喵\n门槛or普通转账都是不退的！",
+        "id": "1749512000340942848",
+        "is_identity_verified": false,
+        "location": "在你身边",
+        "most_recent_tweet_id": "2108967156843233584",
+        "name": "千花瞳🐹",
+        "pinned_tweet_id": "1816715704852447677",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1749512000340942848/1776887226",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042292135530283008/WyZhosCZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1320,
+          "following_count": 230,
+          "like_count": 1244,
+          "listed_count": 1,
+          "media_count": 316,
+          "tweet_count": 1988
+        },
+        "url": "",
+        "username": "jiu95061",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
