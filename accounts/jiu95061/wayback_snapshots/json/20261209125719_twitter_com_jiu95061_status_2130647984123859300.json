@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1749512000340942848",
+    "conversation_id": "2130309782602973470",
+    "created_at": "2026-12-09T12:57:19.000Z",
+    "display_text_range": [
+      12,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T13:57:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130647984123859300"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2116943883451990016",
+          "start": 0,
+          "username": "rrdw_furry"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130647984123859300",
+    "in_reply_to_user_id": "2116943883451990016",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130309782602973470",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rrdw_furry 傻逼。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2560,
+        "media_key": "3_2130309750575296512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBhbmiXcAAs6iu.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1749512000340942848",
+        "conversation_id": "2130309782602973470",
+        "created_at": "2026-12-09T12:57:19.000Z",
+        "display_text_range": [
+          12,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T13:57:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130647984123859300"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2116943883451990016",
+              "start": 0,
+              "username": "rrdw_furry"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130647984123859300",
+        "in_reply_to_user_id": "2116943883451990016",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130309782602973470",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rrdw_furry 傻逼。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130309750575296512"
+          ]
+        },
+        "author_id": "2116943883451990016",
+        "conversation_id": "2130309782602973470",
+        "created_at": "2026-12-08T14:33:26.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T15:33:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130309782602973470"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jzBei30OCC",
+              "end": 36,
+              "expanded_url": "https://x.com/rrdw_furry/status/2130309782602973470/photo/1",
+              "media_key": "3_2130309750575296512",
+              "start": 13,
+              "url": "https://t.co/jzBei30OCC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130309782602973470",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130309750575296512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 8422,
+          "like_count": 37,
+          "quote_count": 1,
+          "reply_count": 79,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "16正是爱玩的年纪#正太 https://t.co/jzBei30OCC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-22T19:19:11.000Z",
+        "description": "🐰千花瞳👁️/intp/双相ii型/退学女高/自伤/od/m/顺女友跨/账号会发裸照 血图⚠️//家里不给生活费我没饭吃\n🚪：52/66/88/188/520/1314 66以上开朋友圈。\n略懂药理\n💕想入的可以私我要赞赏码/支付宝口令也支持 谢谢爸爸\n谢谢关注喵\n门槛or普通转账都是不退的！",
+        "id": "1749512000340942848",
+        "is_identity_verified": false,
+        "location": "在你身边",
+        "most_recent_tweet_id": "2130647984123859300",
+        "name": "千花瞳🐹",
+        "pinned_tweet_id": "2116891194303414681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1749512000340942848/1776887226",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116565075524001792/K76rYUq2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1431,
+          "following_count": 233,
+          "like_count": 1278,
+          "listed_count": 1,
+          "media_count": 330,
+          "tweet_count": 2089
+        },
+        "url": "",
+        "username": "jiu95061",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-01T17:27:51.000Z",
+        "description": "（骂我的 自拍就是全家福）\n喜欢长相可爱的瘦瘦的(๑•.•๑)\n想找对象✧٩(ˊωˋ*)و✧\n（极度缺爱中）\n男高 170 115 可1可0\nxp有很多啦 怪怪的 嘿嘿\nxp有很多啦，怪怪的",
+        "id": "2116943883451990016",
+        "is_identity_verified": false,
+        "location": "成都",
+        "most_recent_tweet_id": "2130583284572619000",
+        "name": "瑞瑞大王",
+        "pinned_tweet_id": "2121628944856170680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2116943883451990016/1796576842",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116945673811623936/DJHBQe6K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 138,
+          "following_count": 11,
+          "like_count": 2,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 21
+        },
+        "url": "",
+        "username": "rrdw_furry",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

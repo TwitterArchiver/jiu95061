@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1749512000340942848",
+    "conversation_id": "2132832911141527991",
+    "created_at": "2026-12-15T16:46:48.000Z",
+    "display_text_range": [
+      8,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T17:46:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132880061007310889"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2132179749820563457",
+          "start": 0,
+          "username": "seul0n"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132880061007310889",
+    "in_reply_to_user_id": "2132179749820563457",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132832911141527991",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@seul0n 家里不是有一个吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15020,
+        "height": 1280,
+        "media_key": "13_2132832844653166592",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132832844653166592/img/k_2hLX1H-H46Nwp0.jpg",
+        "public_metrics": {
+          "view_count": 3439
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132832844653166592/vid/avc1/320x568/FyoW2j7NuXKaqtCl.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132832844653166592/vid/avc1/480x852/Ff4RwgNifbbTuIw2.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132832844653166592/vid/avc1/720x1280/H7sjwOs7xVoZWaJo.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2132832844653166592/pl/4_6QOs8TjC7WmUi3.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1749512000340942848",
+        "conversation_id": "2132832911141527991",
+        "created_at": "2026-12-15T16:46:48.000Z",
+        "display_text_range": [
+          8,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T17:46:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132880061007310889"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2132179749820563457",
+              "start": 0,
+              "username": "seul0n"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132880061007310889",
+        "in_reply_to_user_id": "2132179749820563457",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132832911141527991",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@seul0n 家里不是有一个吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132832844653166592"
+          ]
+        },
+        "author_id": "2132179749820563457",
+        "conversation_id": "2132832911141527991",
+        "created_at": "2026-12-15T13:39:26.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T14:39:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132832911141527991"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yFKH8maiOP",
+              "end": 38,
+              "expanded_url": "https://x.com/seul0n/status/2132832911141527991/video/1",
+              "media_key": "13_2132832844653166592",
+              "start": 15,
+              "url": "https://t.co/yFKH8maiOP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132832911141527991",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2132832844653166592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 11255,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 55,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "哪个母狗想被爸爸的大鸡吧操？ https://t.co/yFKH8maiOP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-22T19:19:11.000Z",
+        "description": "🐰千花瞳👁️/intp/双相ii型/退学女高/自伤/od/m/顺女友跨/账号会发裸照 血图⚠️//家里不给生活费我没饭吃\n🚪：52/66/88/188/520/1314 66以上开朋友圈。\n略懂药理\n💕想入的可以私我要赞赏码/支付宝口令也支持 谢谢爸爸\n谢谢关注喵\n门槛or普通转账都是不退的！",
+        "id": "1749512000340942848",
+        "is_identity_verified": false,
+        "location": "在你身边",
+        "most_recent_tweet_id": "2132880061007310889",
+        "name": "千花瞳🐹",
+        "pinned_tweet_id": "2116891194303414681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1749512000340942848/1776887226",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116565075524001792/K76rYUq2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1435,
+          "following_count": 230,
+          "like_count": 1280,
+          "listed_count": 1,
+          "media_count": 331,
+          "tweet_count": 2115
+        },
+        "url": "",
+        "username": "jiu95061",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-13T18:24:38.000Z",
+        "description": "",
+        "id": "2132179749820563457",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132865933471260939",
+        "name": "小天使",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132180059171532801/SkJlhmcV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 59,
+          "following_count": 1,
+          "like_count": 159,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 238
+        },
+        "url": "",
+        "username": "seul0n",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
